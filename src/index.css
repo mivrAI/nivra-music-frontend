@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face{
+    font-family: 'Radon';
+    src: url('./assets/fonts/Radon.ttf') format('truetype');
+    font-weight: normal;
+    font-size: normal;
+}
+*{
+    font-family: "Inria Serif", serif;
+}
+body {
+  background: linear-gradient(135deg, #134E5E, #0B3037);
+  min-height: 100vh;
+}
+.glass {
+  background: linear-gradient(
+      135deg,
+      rgba(19, 78, 94, 0.2),
+      rgba(11, 48, 55, 0.095)
+  );
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.158);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.458);
+}
+
+

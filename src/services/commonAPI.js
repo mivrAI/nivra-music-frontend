@@ -1,0 +1,16 @@
+// import axios
+import axios from 'axios'
+
+export const commonAPI = async(httpRequest,url,reqBody,reqHeader)=>{
+    const resConfig = {
+        method : httpRequest,
+        url,
+        data : reqBody,
+        headers : reqHeader
+    }
+    return await axios(resConfig).then((res)=>{
+        return res;
+    }).catch((err)=>{
+        return err;
+    })
+}
